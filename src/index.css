@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #1f1f1f;
+  --color-muted: #6a6a6a;
+  --color-line: #ebebeb;
+  --color-soft: #f7f7f7;
+  --color-brand: #f43f5e;
+  --color-brand-dark: #d61f45;
+  --color-night: #0f1115;
+  --shadow-card: 0 6px 24px rgba(0, 0, 0, 0.08);
+  --shadow-float: 0 18px 50px rgba(0, 0, 0, 0.18);
+}
+
+html { scroll-behavior: smooth; }
+body { @apply bg-white font-sans text-ink antialiased; }
+::selection { background: #fecdd3; }
+
+.btn-brand {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3.5 font-semibold text-white transition;
+  background: linear-gradient(90deg, #f43f5e 0%, #e11d48 55%, #db2777 100%);
+  box-shadow: 0 10px 25px -8px rgba(225, 29, 72, 0.55);
+}
+.btn-brand:hover { filter: brightness(1.06); transform: translateY(-1px); }
+.btn-ghost {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl border border-ink/15 bg-white px-6 py-3.5 font-semibold text-ink transition hover:border-ink/40;
+}
+.section { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+.eyebrow { @apply text-sm font-semibold tracking-wide text-brand uppercase; }
+.h2 { @apply text-3xl font-extrabold tracking-tight sm:text-4xl; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+section[id] { scroll-margin-top: 4.5rem; }

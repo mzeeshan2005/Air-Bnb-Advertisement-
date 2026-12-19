@@ -1,0 +1,735 @@
+{
+  "airbnbUrl": "https://www.airbnb.com/rooms/805696732629169817",
+  "title": "2 bed Luxury Apartment DHA Phase 8",
+  "propertyType": "Entire rental unit",
+  "capacity": [
+    "4 guests",
+    "2 bedrooms",
+    "2 beds",
+    "2 baths"
+  ],
+  "location": {
+    "area_from_title": "DHA Phase 8, Lahore",
+    "city": "Lahore",
+    "full": "Lahore, Punjab, Pakistan",
+    "neighbourhood_breadcrumb": "Lahore Cantt",
+    "latitude": 31.50151,
+    "longitude": 74.44664,
+    "is_exact_location": false,
+    "google_maps": "https://www.google.com/maps?q=31.50151,74.44664",
+    "airbnb_city_blurb": "Pilgrims gather at Sufi shrines as the historic walled quarter and a deep literary culture give this Pakistani city layered character."
+  },
+  "description": "Welcome to my peaceful elegant and minimalistic decor 2 bedroom luxury apartment. it is centrally located in Lahore with all the necessary amenities inside it.\n----\nFree high speed Wifi \n24/7 electricity backup on automatic generator \nInstant hot water \nElegantly decorated lounge\nBoth bedrooms have a terrace with a lovely view\n3 Inverters ideal for summer and winter \n55-inch Samsung Smart TV Voice-activated includes (Prime video, Youtube etc.)\nMicrowave \nRefrigerator \nCloth Iron stand",
+  "highlights": [
+    {
+      "headline": "In central Lahore, near a park",
+      "body": "A park is steps away, and several guests note the apartment is close to the airport and Ring Road."
+    },
+    {
+      "headline": "Reliable AC and entertainment",
+      "body": "A 55-inch Smart TV with streaming, AC throughout, and 24/7 electricity backup on generator."
+    },
+    {
+      "headline": "A responsive and helpful host",
+      "body": "Many guests praise the host for quick replies and going out of the way to help during their stay."
+    }
+  ],
+  "sleeping": [
+    {
+      "room": "Bedroom 1",
+      "beds": [
+        "1 king bed",
+        "1 floor mattress"
+      ]
+    },
+    {
+      "room": "Bedroom 2",
+      "beds": [
+        "1 king bed"
+      ]
+    },
+    {
+      "room": "Living room",
+      "beds": [
+        "1 couch"
+      ]
+    }
+  ],
+  "roomsTour": [
+    {
+      "room": "Living room",
+      "features": [
+        "Couch",
+        "Air conditioning",
+        "Ceiling fan",
+        "Ethernet connection",
+        "TV",
+        "Iron",
+        "Wifi",
+        "Dining table"
+      ]
+    },
+    {
+      "room": "Full kitchen",
+      "features": [
+        "Cooking basics",
+        "Dishes and silverware",
+        "Dishwasher",
+        "Wine glasses",
+        "Hot water kettle",
+        "Hot water",
+        "Kitchen",
+        "Microwave",
+        "Mini fridge"
+      ]
+    },
+    {
+      "room": "Dining area",
+      "features": [
+        "Air conditioning",
+        "Dining table"
+      ]
+    },
+    {
+      "room": "Bedroom 1",
+      "features": [
+        "King bed",
+        "Floor mattress",
+        "Air conditioning",
+        "Ceiling fan",
+        "Clothing storage",
+        "Extra pillows and blankets",
+        "Hangers"
+      ]
+    },
+    {
+      "room": "Bedroom 2",
+      "features": [
+        "King bed",
+        "Air conditioning",
+        "Ceiling fan",
+        "Clothing storage",
+        "Extra pillows and blankets",
+        "Hangers",
+        "Bed linens"
+      ]
+    },
+    {
+      "room": "Full bathroom 1",
+      "features": [
+        "Body soap",
+        "Cleaning products",
+        "Hot water",
+        "Shampoo"
+      ]
+    },
+    {
+      "room": "Full bathroom 2",
+      "features": [
+        "Body soap",
+        "Cleaning products",
+        "Hot water",
+        "Shampoo"
+      ]
+    },
+    {
+      "room": "Additional photos",
+      "features": []
+    }
+  ],
+  "amenities": {
+    "Bathroom": [
+      {
+        "name": "Hair dryer",
+        "detail": ""
+      },
+      {
+        "name": "Cleaning products",
+        "detail": ""
+      },
+      {
+        "name": "L'Oreal shampoo",
+        "detail": ""
+      },
+      {
+        "name": "L'Oreal body soap",
+        "detail": ""
+      },
+      {
+        "name": "Hot water",
+        "detail": ""
+      }
+    ],
+    "Bedroom and laundry": [
+      {
+        "name": "Dryer",
+        "detail": ""
+      },
+      {
+        "name": "Essentials",
+        "detail": "Towels, bed sheets, soap, and toilet paper"
+      },
+      {
+        "name": "Hangers",
+        "detail": ""
+      },
+      {
+        "name": "Bed linens",
+        "detail": "Cotton linens"
+      },
+      {
+        "name": "Extra pillows and blankets",
+        "detail": ""
+      },
+      {
+        "name": "Room-darkening shades",
+        "detail": ""
+      },
+      {
+        "name": "Iron",
+        "detail": ""
+      },
+      {
+        "name": "Safe",
+        "detail": ""
+      },
+      {
+        "name": "Clothing storage",
+        "detail": ""
+      }
+    ],
+    "Entertainment": [
+      {
+        "name": "Ethernet connection",
+        "detail": ""
+      },
+      {
+        "name": "55 inch HDTV with Amazon Prime Video, Netflix",
+        "detail": ""
+      },
+      {
+        "name": "Books and reading material",
+        "detail": ""
+      },
+      {
+        "name": "Theme room",
+        "detail": "A room or multiple spaces that are designed to follow the same theme"
+      }
+    ],
+    "Heating and cooling": [
+      {
+        "name": "Air conditioning",
+        "detail": ""
+      },
+      {
+        "name": "Ceiling fan",
+        "detail": ""
+      }
+    ],
+    "Home safety": [
+      {
+        "name": "Fire extinguisher",
+        "detail": ""
+      }
+    ],
+    "Internet and office": [
+      {
+        "name": "Wifi",
+        "detail": ""
+      },
+      {
+        "name": "Dedicated workspace",
+        "detail": "In a room with a door"
+      }
+    ],
+    "Kitchen and dining": [
+      {
+        "name": "Kitchen",
+        "detail": "Space where guests can cook their own meals"
+      },
+      {
+        "name": "Refrigerator",
+        "detail": ""
+      },
+      {
+        "name": "Microwave",
+        "detail": ""
+      },
+      {
+        "name": "Cooking basics",
+        "detail": "Pots and pans, oil, salt and pepper"
+      },
+      {
+        "name": "Dishes and silverware",
+        "detail": "Plates, bowls, cups, cutlery, and other utensils"
+      },
+      {
+        "name": "Mini fridge",
+        "detail": ""
+      },
+      {
+        "name": "Dishwasher",
+        "detail": ""
+      },
+      {
+        "name": "Gas stove",
+        "detail": ""
+      },
+      {
+        "name": "Hot water kettle",
+        "detail": ""
+      },
+      {
+        "name": "Wine glasses",
+        "detail": ""
+      },
+      {
+        "name": "Dining table",
+        "detail": ""
+      }
+    ],
+    "Location features": [
+      {
+        "name": "Private entrance",
+        "detail": "Separate street or building entrance"
+      }
+    ],
+    "Outdoor": [
+      {
+        "name": "Patio or balcony",
+        "detail": ""
+      }
+    ],
+    "Parking and facilities": [
+      {
+        "name": "Free parking on premises",
+        "detail": ""
+      },
+      {
+        "name": "Free street parking",
+        "detail": ""
+      },
+      {
+        "name": "Elevator",
+        "detail": "The home or building has an elevator that’s at least 52 inches deep and a doorway at least 32 inches wide"
+      }
+    ],
+    "Services": [
+      {
+        "name": "Pets allowed",
+        "detail": "Assistance animals are always allowed"
+      },
+      {
+        "name": "Luggage dropoff allowed",
+        "detail": "Guests can drop off their bags before or after check-in time"
+      },
+      {
+        "name": "Smoking allowed",
+        "detail": ""
+      },
+      {
+        "name": "Long term stays allowed",
+        "detail": "Allow stay for 28 days or more"
+      },
+      {
+        "name": "Self check-in",
+        "detail": ""
+      },
+      {
+        "name": "Lockbox",
+        "detail": ""
+      },
+      {
+        "name": "Housekeeping",
+        "detail": ""
+      }
+    ],
+    "What's not offered": [
+      {
+        "name": "Exterior security cameras on property",
+        "detail": null
+      },
+      {
+        "name": "Washer",
+        "detail": ""
+      },
+      {
+        "name": "Smoke alarm",
+        "detail": "This place may not have a smoke detector. Reach out to the host with any questions."
+      },
+      {
+        "name": "Carbon monoxide alarm",
+        "detail": "This place may not have a carbon monoxide detector. Reach out to the host with any questions."
+      },
+      {
+        "name": "Portable heater",
+        "detail": ""
+      }
+    ]
+  },
+  "ratings": {
+    "overall": 4.8,
+    "review_count": 254,
+    "guest_favorite": "One of the most loved homes on Airbnb, according to guests",
+    "categories": {
+      "Cleanliness": "4.7",
+      "Accuracy": "4.8",
+      "Check-in": "4.8",
+      "Communication": "4.8",
+      "Location": "4.7",
+      "Value": "4.7"
+    },
+    "distribution": [
+      "5 stars, 87% of reviews",
+      "4 stars, 9% of reviews",
+      "3 stars, 2% of reviews",
+      "2 stars, 1% of reviews",
+      "1 stars, 1% of reviews"
+    ],
+    "review_themes_ai_summary": {
+      "Cleanliness": "Most guests find the place clean and well-maintained.",
+      "Hospitality": "Most guests find the host responsive, friendly, and helpful.",
+      "Accuracy": "Most guests find the listing accurate and matching the photos.",
+      "Comfort": "Most guests find the place comfortable and cozy.",
+      "Check-in": "Check-in is easy and smooth. The host is responsive and accommodating with flexible timing.",
+      "Condition": "Most guests find the place well maintained, but a few reported issues with fixtures or linens.",
+      "Location": "Most guests find the location convenient and close to the airport.",
+      "Family": "Guests say it's a great, spacious place for families. Kids loved the park and Netflix.",
+      "Air conditioning": "Several guests find the air conditioning works well, but a couple said it was broken or smelled.",
+      "Checkout": "Checkout is easy and smooth. The host is accommodating, with one guest noting a late checkout."
+    }
+  },
+  "host": {
+    "name": "Hussain",
+    "verified": true,
+    "superhost": false,
+    "since": "Started hosting in 2023",
+    "hosting_for": "4 years hosting",
+    "about": [
+      "Born in the 90s",
+      "I spend too much time: Procrestinating lol"
+    ],
+    "cohosts": [
+      "Mohsin"
+    ]
+  },
+  "rules": {
+    "standard": [
+      {
+        "rule": "Up to 4 overnight guests",
+        "detail": null
+      },
+      {
+        "rule": "Pets allowed",
+        "detail": "1 maximum"
+      },
+      {
+        "rule": "Smoking is allowed",
+        "detail": "Including vaping and e-cigarettes"
+      },
+      {
+        "rule": "No parties or events",
+        "detail": null
+      },
+      {
+        "rule": "No commercial photography",
+        "detail": "Including commercial filming"
+      },
+      {
+        "rule": "Lock up at checkout",
+        "detail": null
+      }
+    ],
+    "additional_from_host": "Parties, including wedding ceremonies and birthday celebrations, are strictly prohibited. Violation of this policy will result in a fine of $500.\n\nPossession of firearms or engaging in drugs and alcohol use on the premises will incur a fine of $500.\n\nGuests are required to share an identity card or another form of identification picture in the chat for at least one member of their party before check-in.\n\nA late departure fee of $5 per minute will be charged for departures after the designated check-out time.\n\nLoud music is not permitted. Non-compliance will lead to a $500 fine.\n\nAccording to the building rules, each guest must submit at least a copy of their identity card at check-in, which will be returned when check-out."
+  },
+  "safety": [
+    {
+      "item": "Carbon monoxide alarm not reported",
+      "detail": "The Host hasn't reported a carbon monoxide alarm on the property. We suggest bringing a portable detector for your trip."
+    },
+    {
+      "item": "Smoke alarm not reported",
+      "detail": "The Host hasn't reported a smoke alarm on the property. We suggest bringing a portable detector for your trip."
+    }
+  ],
+  "photos": [
+    {
+      "id": "Living_room_01",
+      "room": "Living room",
+      "tourRoom": "Living room",
+      "alt": "Wide shot of the lounge: large grey sectional sofa, black glass coffee table, wall-mounted TV with red backlight, ceiling fan, tray ceiling with recessed lights, round dining table and AC in the background",
+      "description": "Wide shot of the lounge: large grey sectional sofa, black glass coffee table, wall-mounted TV with red backlight, ceiling fan, tray ceiling with recessed lights, round dining table and AC in the background. Best opening or hero shot.",
+      "src": "/images/Living_room_01.webp",
+      "thumb": "/images/thumb/Living_room_01.webp"
+    },
+    {
+      "id": "Living_room_02",
+      "room": "Living room",
+      "tourRoom": "Living room",
+      "alt": "Close-up decor detail: 'thinker' figurine on a gold frame cube on a dark wood TV console with gold knob",
+      "description": "Close-up decor detail: 'thinker' figurine on a gold frame cube on a dark wood TV console with gold knob. Good B-roll or transition shot.",
+      "src": "/images/Living_room_02.webp",
+      "thumb": "/images/thumb/Living_room_02.webp"
+    },
+    {
+      "id": "Living_room_03",
+      "room": "Living room",
+      "tourRoom": "Living room",
+      "alt": "Corridor view with a white laser-cut decorative partition screen, glossy marble-look floor, wooden doors and a frosted-glass door; looks into the lounge on the right",
+      "description": "Corridor view with a white laser-cut decorative partition screen, glossy marble-look floor, wooden doors and a frosted-glass door; looks into the lounge on the right. Good for the walk-in shot of the tour.",
+      "src": "/images/Living_room_03.webp",
+      "thumb": "/images/thumb/Living_room_03.webp"
+    },
+    {
+      "id": "Living_room_04",
+      "room": "Living room",
+      "tourRoom": "Living room",
+      "alt": "Detail of black wall-mounted shadow-box shelves with glowing lantern decor",
+      "description": "Detail of black wall-mounted shadow-box shelves with glowing lantern decor. B-roll.",
+      "src": "/images/Living_room_04.webp",
+      "thumb": "/images/thumb/Living_room_04.webp"
+    },
+    {
+      "id": "Living_room_05",
+      "room": "Living room",
+      "tourRoom": "Living room",
+      "alt": "Low angle of the TV wall at night: TV with blue LED backlight, tall palm plant in a white planter, dark TV console, curtains and a rug.",
+      "description": "Low angle of the TV wall at night: TV with blue LED backlight, tall palm plant in a white planter, dark TV console, curtains and a rug.",
+      "src": "/images/Living_room_05.webp",
+      "thumb": "/images/thumb/Living_room_05.webp"
+    },
+    {
+      "id": "Living_room_06",
+      "room": "Living room",
+      "tourRoom": "Living room",
+      "alt": "Night mood shot: TV with blue LED glow, sculptural driftwood floor lamp, grey sofa in the foreground.",
+      "description": "Night mood shot: TV with blue LED glow, sculptural driftwood floor lamp, grey sofa in the foreground.",
+      "src": "/images/Living_room_06.webp",
+      "thumb": "/images/thumb/Living_room_06.webp"
+    },
+    {
+      "id": "Living_room_07",
+      "room": "Living room",
+      "tourRoom": "Living room",
+      "alt": "Soft detail shot: grey velvet armchair, indoor plants, gold frame decor, sheer curtains and a rug.",
+      "description": "Soft detail shot: grey velvet armchair, indoor plants, gold frame decor, sheer curtains and a rug.",
+      "src": "/images/Living_room_07.webp",
+      "thumb": "/images/thumb/Living_room_07.webp"
+    },
+    {
+      "id": "Full_kitchen_01",
+      "room": "Full kitchen",
+      "tourRoom": "Full kitchen",
+      "alt": "Full kitchen: white marble-effect cabinets, glass-front lit upper cabinets, blue range hood, gas hob, microwave, water dispenser, frosted glass door.",
+      "description": "Full kitchen: white marble-effect cabinets, glass-front lit upper cabinets, blue range hood, gas hob, microwave, water dispenser, frosted glass door.",
+      "src": "/images/Full_kitchen_01.webp",
+      "thumb": "/images/thumb/Full_kitchen_01.webp"
+    },
+    {
+      "id": "Full_kitchen_02",
+      "room": "Full kitchen",
+      "tourRoom": "Full kitchen",
+      "alt": "Kitchen detail: built-in 4-burner gas hob, open drawer with pots and pans, plates and bowls, microwave, kettle, pantry snacks.",
+      "description": "Kitchen detail: built-in 4-burner gas hob, open drawer with pots and pans, plates and bowls, microwave, kettle, pantry snacks.",
+      "src": "/images/Full_kitchen_02.webp",
+      "thumb": "/images/thumb/Full_kitchen_02.webp"
+    },
+    {
+      "id": "Dining_area_01",
+      "room": "Dining area",
+      "tourRoom": "Dining area",
+      "alt": "Overhead view of a round glass dining table for 4 with wooden chairs, set with white plates, cutlery, glasses and a black runner; iron and ironing stand in the background.",
+      "description": "Overhead view of a round glass dining table for 4 with wooden chairs, set with white plates, cutlery, glasses and a black runner; iron and ironing stand in the background.",
+      "src": "/images/Dining_area_01.webp",
+      "thumb": "/images/thumb/Dining_area_01.webp"
+    },
+    {
+      "id": "Bedroom_1_01",
+      "room": "Bedroom 1",
+      "tourRoom": "Bedroom 1",
+      "alt": "Close-up of the king bed with a black quilted diamond headboard with gold accents, black linens and a bedside lamp.",
+      "description": "Close-up of the king bed with a black quilted diamond headboard with gold accents, black linens and a bedside lamp.",
+      "src": "/images/Bedroom_1_01.webp",
+      "thumb": "/images/thumb/Bedroom_1_01.webp"
+    },
+    {
+      "id": "Bedroom_1_02",
+      "room": "Bedroom 1",
+      "tourRoom": "Bedroom 1",
+      "alt": "Full room: king bed with blue LED under-glow, black quilted headboard, twin bedside lamps, ceiling fan, black wardrobes, marble-look floor.",
+      "description": "Full room: king bed with blue LED under-glow, black quilted headboard, twin bedside lamps, ceiling fan, black wardrobes, marble-look floor.",
+      "src": "/images/Bedroom_1_02.webp",
+      "thumb": "/images/thumb/Bedroom_1_02.webp"
+    },
+    {
+      "id": "Bedroom_1_03",
+      "room": "Bedroom 1",
+      "tourRoom": "Bedroom 1",
+      "alt": "Side detail of the black velvet bed, headboard with gold studs, bedside table and lamp.",
+      "description": "Side detail of the black velvet bed, headboard with gold studs, bedside table and lamp.",
+      "src": "/images/Bedroom_1_03.webp",
+      "thumb": "/images/thumb/Bedroom_1_03.webp"
+    },
+    {
+      "id": "Bedroom_2_01",
+      "room": "Bedroom 2",
+      "tourRoom": "Bedroom 2",
+      "alt": "Full room with blue LED lighting: king bed with grey channel-tufted headboard, ceiling fan, wood-finish wardrobe, curtains to the terrace, bedside lamps.",
+      "description": "Full room with blue LED lighting: king bed with grey channel-tufted headboard, ceiling fan, wood-finish wardrobe, curtains to the terrace, bedside lamps.",
+      "src": "/images/Bedroom_2_01.webp",
+      "thumb": "/images/thumb/Bedroom_2_01.webp"
+    },
+    {
+      "id": "Full_bathroom_1_01",
+      "room": "Full bathroom 1",
+      "tourRoom": "Full bathroom 1",
+      "alt": "Dark stone-tile bathroom: wall-hung WC, floating white vanity, large mirror, glass shower door.",
+      "description": "Dark stone-tile bathroom: wall-hung WC, floating white vanity, large mirror, glass shower door.",
+      "src": "/images/Full_bathroom_1_01.webp",
+      "thumb": "/images/thumb/Full_bathroom_1_01.webp"
+    },
+    {
+      "id": "Full_bathroom_2_01",
+      "room": "Full bathroom 2",
+      "tourRoom": "Full bathroom 2",
+      "alt": "Brown mosaic-tile bathroom: wall-hung WC, white floating vanity with mirror, frosted window, open shower area.",
+      "description": "Brown mosaic-tile bathroom: wall-hung WC, white floating vanity with mirror, frosted window, open shower area.",
+      "src": "/images/Full_bathroom_2_01.webp",
+      "thumb": "/images/thumb/Full_bathroom_2_01.webp"
+    },
+    {
+      "id": "Additional_photos_01",
+      "room": "Bedroom 1 (likely)",
+      "tourRoom": "Additional photos",
+      "alt": "Bedroom at night with blue ambient light: black quilted headboard bed, ceiling fan with shadow, bedside lamps, blackout curtains.",
+      "description": "Bedroom at night with blue ambient light: black quilted headboard bed, ceiling fan with shadow, bedside lamps, blackout curtains.",
+      "src": "/images/Additional_photos_01.webp",
+      "thumb": "/images/thumb/Additional_photos_01.webp"
+    },
+    {
+      "id": "Additional_photos_02",
+      "room": "Bathroom (vanity detail)",
+      "tourRoom": "Additional photos",
+      "alt": "Close-up of a vanity: zig-zag mosaic tile backsplash, white basin, chrome tap, toiletries basket and a small plant.",
+      "description": "Close-up of a vanity: zig-zag mosaic tile backsplash, white basin, chrome tap, toiletries basket and a small plant.",
+      "src": "/images/Additional_photos_02.webp",
+      "thumb": "/images/thumb/Additional_photos_02.webp"
+    },
+    {
+      "id": "Additional_photos_03",
+      "room": "Bedroom 2 (likely)",
+      "tourRoom": "Additional photos",
+      "alt": "Bedroom with a blue LED strip along a wall-mounted TV panel, grey bed, wood wardrobe and a door to the curtains.",
+      "description": "Bedroom with a blue LED strip along a wall-mounted TV panel, grey bed, wood wardrobe and a door to the curtains.",
+      "src": "/images/Additional_photos_03.webp",
+      "thumb": "/images/thumb/Additional_photos_03.webp"
+    },
+    {
+      "id": "Additional_photos_04",
+      "room": "Building lobby / elevator",
+      "tourRoom": "Additional photos",
+      "alt": "Building elevator with a steel door set in a decorative stone-and-bronze lobby wall with a patterned tile floor",
+      "description": "Building elevator with a steel door set in a decorative stone-and-bronze lobby wall with a patterned tile floor. Caption: 'Wheelchair accessible elevator'. Good for the arrival shot.",
+      "src": "/images/Additional_photos_04.webp",
+      "thumb": "/images/thumb/Additional_photos_04.webp"
+    },
+    {
+      "id": "Additional_photos_05",
+      "room": "Bedroom 2 (likely)",
+      "tourRoom": "Additional photos",
+      "alt": "Bedside detail at night: grey bed with blue LED under-glow, black bedside table, glowing lamp.",
+      "description": "Bedside detail at night: grey bed with blue LED under-glow, black bedside table, glowing lamp.",
+      "src": "/images/Additional_photos_05.webp",
+      "thumb": "/images/thumb/Additional_photos_05.webp"
+    },
+    {
+      "id": "Additional_photos_06",
+      "room": "Kitchen",
+      "tourRoom": "Additional photos",
+      "alt": "Kitchen in evening light: marble-effect cabinets, lit glass upper cabinets, gas hob, microwave, sink.",
+      "description": "Kitchen in evening light: marble-effect cabinets, lit glass upper cabinets, gas hob, microwave, sink.",
+      "src": "/images/Additional_photos_06.webp",
+      "thumb": "/images/thumb/Additional_photos_06.webp"
+    },
+    {
+      "id": "Additional_photos_07",
+      "room": "Bathroom 2",
+      "tourRoom": "Additional photos",
+      "alt": "Another angle of Bathroom 2: brown mosaic tiles, WC, floating vanity, mirror and window.",
+      "description": "Another angle of Bathroom 2: brown mosaic tiles, WC, floating vanity, mirror and window.",
+      "src": "/images/Additional_photos_07.webp",
+      "thumb": "/images/thumb/Additional_photos_07.webp"
+    }
+  ],
+  "scenes": [
+    {
+      "key": "living",
+      "label": "Living room",
+      "image": "/images/Living_room_01.webp",
+      "depth": "/depth/living.png",
+      "near": 1.211,
+      "far": 15.384,
+      "fovV": 75
+    },
+    {
+      "key": "bedroom",
+      "label": "Bedroom 2",
+      "image": "/images/Bedroom_2_01.webp",
+      "depth": "/depth/bedroom.png",
+      "near": 2.491,
+      "far": 10.446,
+      "fovV": 75
+    },
+    {
+      "key": "kitchen",
+      "label": "Kitchen",
+      "image": "/images/Full_kitchen_01.webp",
+      "depth": "/depth/kitchen.png",
+      "near": 1.658,
+      "far": 9.382,
+      "fovV": 75
+    }
+  ],
+  "chapters": [
+    {
+      "label": "Building lobby",
+      "time": 0.0
+    },
+    {
+      "label": "Entrance corridor",
+      "time": 2.95
+    },
+    {
+      "label": "Living room",
+      "time": 6.75
+    },
+    {
+      "label": "Dining area",
+      "time": 17.65
+    },
+    {
+      "label": "Kitchen",
+      "time": 20.95
+    },
+    {
+      "label": "Bedroom 1",
+      "time": 27.55
+    },
+    {
+      "label": "Bathroom 1",
+      "time": 34.65
+    },
+    {
+      "label": "Bedroom 2",
+      "time": 37.95
+    },
+    {
+      "label": "Bathroom 2",
+      "time": 45.05
+    },
+    {
+      "label": "Living room",
+      "time": 48.35
+    }
+  ]
+}
